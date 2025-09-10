@@ -1,6 +1,6 @@
 import { OrbitControls } from "@react-three/drei";
 import Woman from "./Woman";
-import Scene from "./Scene"
+
 const Experience = () => {
   return (
     <>
@@ -13,8 +13,7 @@ const Experience = () => {
         shadow-mapSize-height={1024}
       />
       <group position={[0, -1, 0]}>
-        {/* <Woman /> */}
-       <Scene />
+        <Woman />
       </group>
       <mesh
         rotation={[-0.5 * Math.PI, 0, 0]}
